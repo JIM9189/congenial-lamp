@@ -41,3 +41,4 @@ constitute professional advice, and contain no confidential client
 information.
 
 ![Cassiopeia A](cassiopeia-a.jpg)
+The hot dust that makes up Cassiopeia A. Image Credit:NASA, ESA, CSA, STScI, Tea Temim (Columbia University), Rick Arendt (UMBC), Dan Milisavljevic (Purdue University).
