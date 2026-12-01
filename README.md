@@ -39,3 +39,5 @@ or send a pull request.
 These are personal reflections. They do not speak for EY or ICAS, do not
 constitute professional advice, and contain no confidential client
 information.
+
+![Cassiopeia A](cassiopeia-a.jpg)
